@@ -1,0 +1,8 @@
+replicaCount: 2
+image:
+  repository: <meghana_204>/hms-backend
+  tag: "1.0"
+  pullPolicy: IfNotPresent
+service:
+  type: ClusterIP
+  port: 8089
